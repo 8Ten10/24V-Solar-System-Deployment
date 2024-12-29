@@ -9,6 +9,7 @@ The voltage and current in AC periodically reverse direction, meaning the polari
 when choosing a fuse size, the most important factor is the amperage draw of the receiving device (the load), not the potential amperage coming from the power source - meaning you should always calculate the fuse size based on the current the device will draw, not the source's capacity.
 Many devices draw only the current they need, and the power source just has to be able to deliver it when required. Amps are always "drawn" from a power source, meaning a device or appliance draws a certain amount of current (amps) from the electrical circuit to operate, rather than being "provided" by the source; think of it like water being drawn from a pipe - the flow of water (current) is drawn by the device using it.
 
+
 The longer the cables, the more likely you will have voltage drop, increase the size of the wires (awg)
 
 **Ressources:**
